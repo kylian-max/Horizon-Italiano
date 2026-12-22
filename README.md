@@ -43,6 +43,6 @@
 > [!CAUTION]
 > **Télécharger Horizon Italiano**
 >
-> Télécharge directement la version **V1.1** (`index.html`) pour l’ouvrir sur ton ordinateur ou ton téléphone :
+> Télécharge directement la version **V1.1** pour l’ouvrir sur ton ordinateur ou ton téléphone :
 >
 > - **[Télécharger index.html (V1.1)](https://github.com/kylian-max/Horizon-Italiano/releases/download/V1.1/index.html)**
