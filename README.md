@@ -43,6 +43,6 @@
 > [!CAUTION]
 > **Télécharger Horizon Italiano**
 >
-> Récupère directement la dernière version autonome (`horizon.html`) pour l’ouvrir sur ton ordinateur ou ton téléphone :
+> Récupère directement la dernière version autonome (`index.html`) pour l’ouvrir sur ton ordinateur ou ton téléphone :
 >
-> - **[Télécharger horizon.html](https://raw.githubusercontent.com/kylian-max/Horizon-Italiano/Praicipal-one/horizon.html)**
+> - **[Télécharger index.html](https://raw.githubusercontent.com/kylian-max/Horizon-Italiano/refs/heads/Praicipal-one/index.html)**
