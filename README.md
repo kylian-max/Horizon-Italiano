@@ -37,3 +37,12 @@
 > - **Nouveautés** : annonces des mises à jour et des nouvelles fonctionnalités.
 > - **Idées d’améliorations ?** : propose ce que tu aimerais ajouter, modifier ou simplifier.
 > - **Bon / Pas bon** : dis-nous ce qui fonctionne bien et ce qui mérite d’être corrigé.
+
+---
+
+> [!CAUTION]
+> **Télécharger Horizon Italiano**
+>
+> Récupère directement la dernière version autonome (`horizon.html`) pour l’ouvrir sur ton ordinateur ou ton téléphone :
+>
+> - **[Télécharger horizon.html](https://raw.githubusercontent.com/kylian-max/Horizon-Italiano/Praicipal-one/horizon.html)**
