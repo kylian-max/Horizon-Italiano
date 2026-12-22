@@ -43,6 +43,6 @@
 > [!CAUTION]
 > **Télécharger Horizon Italiano**
 >
-> Récupère directement la dernière version autonome (`index.html`) pour l’ouvrir sur ton ordinateur ou ton téléphone :
+> Télécharge directement la dernière version publiée (`index.html`) :
 >
-> - **[Télécharger index.html](https://raw.githubusercontent.com/kylian-max/Horizon-Italiano/refs/heads/Praicipal-one/index.html)**
+> - **[Télécharger index.html (Release)](https://github.com/kylian-max/Horizon-Italiano/releases/download/v0.1.0/index.html)**
