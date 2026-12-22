@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="fr" class="">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Horizon Italiano</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pastel-green: #BCE3C5;
+      --pastel-green-dark: #4E8C61;
+      --pastel-green-light: #EBF7EE;
+      --pastel-red: #F7C1C5;
+      --pastel-red-dark: #C25962;
+      --pastel-red-light: #FDF0F1;
+      --cream-white: #FCFBF9;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--cream-white);
+      color: #2D3748;
+      background-image: 
+        radial-gradient(circle at 10% 10%, rgba(188, 227, 197, 0.25) 0%, transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(247, 193, 197, 0.25) 0%, transparent 40%);
+      min-height: 100vh;
+    }
+
+    /* Mode Sombre : Fond noir pastel et ajustements */
+    .dark body {
+      background-color: #121417;
+      color: #E2E8F0;
+      background-image: 
+        radial-gradient(circle at 10% 10%, rgba(78, 140, 97, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(194, 89, 98, 0.12) 0%, transparent 40%);
+    }
+
+    .dark .app-main-box {
+      background-color: #1A1D24 !important;
+      border-color: #314A38 !important;
+    }
+
+    .dark header {
+      background-color: rgba(26, 29, 36, 0.95) !important;
+      border-bottom-color: rgba(78, 140, 97, 0.3) !important;
+    }
+
+    .dark .header-gradient-fade {
+      background: linear-gradient(to bottom, rgba(26, 29, 36, 1) 0%, rgba(26, 29, 36, 0.6) 60%, rgba(26, 29, 36, 0) 100%) !important;
+    }
+
+    .dark .bg-white {
+      background-color: #222630 !important;
+      color: #E2E8F0 !important;
+      border-color: #323846 !important;
+    }
+
+    .dark .bg-\[\#FCFBF9\], .dark .bg-stone-50 {
+      background-color: #1A1D24 !important;
+      color: #E2E8F0 !important;
+      border-color: #323846 !important;
+    }
+
+    .dark .text-stone-800, .dark .text-stone-900, .dark .text-stone-700, .dark .text-stone-600 {
+      color: #E2E8F0 !important;
+    }
+
+    .dark .text-stone-500, .dark .text-stone-400 {
+      color: #A0AEC0 !important;
+    }
+
+    .dark input, .dark select {
+      background-color: #1A1D24 !important;
+      color: #E2E8F0 !important;
+      border-color: #323846 !important;
+    }
+
+    .dark .bg-\[\#EBF7EE\] {
+      background-color: rgba(78, 140, 97, 0.2) !important;
+      color: #86EFAC !important;
+      border-color: rgba(78, 140, 97, 0.4) !important;
+    }
+
+    .dark .border-\[\#BCE3C5\] {
+      border-color: #314A38 !important;
+    }
+
+    .font-serif-italian {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .app-container-border {
+      border: 4px solid var(--pastel-green);
+      box-shadow: 0 10px 30px -5px rgba(78, 140, 97, 0.15);
+    }
+
+    .dark .app-container-border {
+      border-color: #314A38;
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.5);
+    }
+
+    .header-gradient-fade {
+      background: linear-gradient(to bottom, rgba(252, 251, 249, 1) 0%, rgba(252, 251, 249, 0.6) 60%, rgba(252, 251, 249, 0) 100%);
+    }
+
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #CBD5E0; border-radius: 10px; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in { animation: fadeIn 0.25s ease-out forwards; }
+
+    .typing-dot { animation: typingBounce 1.4s infinite ease-in-out both; }
+    .typing-dot:nth-child(1) { animation-delay: -0.32s; }
+    .typing-dot:nth-child(2) { animation-delay: -0.16s; }
+    @keyframes typingBounce {
+      0%, 80%, 100% { transform: scale(0); }
+      40% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen p-2 sm:p-4 md:p-6">
+
+  <!-- Conteneur global avec la bordure verte pastel -->
+  <div class="max-w-5xl w-full mx-auto bg-white/95 rounded-[32px] overflow-hidden app-container-border flex flex-col min-h-[92vh] app-main-box">
+
+    <!-- En-tête -->
+    <header class="bg-white/95 header-gradient-fade pb-2 border-b border-[#BCE3C5]/40">
+      <div class="max-w-5xl mx-auto px-3 sm:px-6 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2.5">
+        <div class="flex items-center justify-between w-full sm:w-auto">
+          <div class="flex items-center gap-3">
+            <!-- Drapeau italien en cercle fixe -->
+            <div class="w-10 h-10 rounded-full overflow-hidden shadow-sm border border-stone-300 flex shrink-0" style="background-color: #ffffff;">
+              <div class="w-1/3 h-full" style="background-color: #98D8AA;"></div>
+              <div class="w-1/3 h-full" style="background-color: #ffffff;"></div>
+              <div class="w-1/3 h-full" style="background-color: #F3A6AC;"></div>
+            </div>
+            <div>
+              <h1 class="text-xl sm:text-2xl font-bold tracking-tight text-stone-800 flex items-center gap-2">
+                Horizon <span class="font-serif-italian italic text-[#4E8C61]">Italiano</span>
+              </h1>
+            </div>
+          </div>
+
+          <!-- Boutons mobiles (Dark Mode + Engrenage) -->
+          <div class="flex items-center gap-2 sm:hidden">
+            <button onclick="toggleDarkMode()" id="dark-mode-btn-mob" class="p-2 rounded-xl border border-stone-200 bg-stone-50 hover:bg-stone-100 text-stone-700 transition flex items-center justify-center">
+              <svg id="dark-icon-mob" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-stone-600 dark:text-stone-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            </button>
+            <button onclick="openApiModal()" class="p-2 rounded-xl border border-stone-200 bg-stone-50 hover:bg-stone-100 text-stone-700 transition flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-stone-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-[#EBF7EE] text-[#4E8C61] border border-[#BCE3C5]">
+            Prof. Mathéo
+          </span>
+          <!-- Boutons desktop (Dark Mode + Engrenage) de même taille -->
+          <div class="hidden sm:flex items-center gap-2">
+            <button onclick="toggleDarkMode()" id="dark-mode-btn" class="p-2 rounded-xl border border-stone-200 bg-stone-50 hover:bg-stone-100 text-stone-700 transition flex items-center justify-center">
+              <svg id="dark-icon" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-stone-600 dark:text-stone-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            </button>
+            <button onclick="openApiModal()" class="p-2 rounded-xl border border-stone-200 bg-stone-50 hover:bg-stone-100 text-stone-700 transition flex items-center justify-center">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-stone-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Barre des 5 onglets avec espacement -->
+      <nav class="max-w-5xl mx-auto px-3 sm:px-6 pb-2">
+        <div class="flex flex-col gap-2">
+          <!-- Rangée du haut : 3 boutons -->
+          <div class="grid grid-cols-3 gap-2">
+            <button onclick="switchTab('exercices')" id="tab-exercices" class="tab-btn flex items-center justify-center text-center px-1.5 sm:px-4 py-3 text-[11px] sm:text-sm font-semibold leading-tight transition-colors bg-white border border-[#BCE3C5] rounded-xl text-stone-600 hover:bg-[#EBF7EE]/40 shadow-xs">
+              <span>Exercices IA</span>
+            </button>
+            <button onclick="switchTab('fiches')" id="tab-fiches" class="tab-btn flex items-center justify-center text-center px-1.5 sm:px-4 py-3 text-[11px] sm:text-sm font-semibold leading-tight transition-colors bg-white border border-[#BCE3C5] rounded-xl text-stone-600 hover:bg-[#EBF7EE]/40 shadow-xs">
+              <span>Fiches Leçons</span>
+            </button>
+            <button onclick="switchTab('objectifs')" id="tab-objectifs" class="tab-btn flex items-center justify-center text-center px-1.5 sm:px-4 py-3 text-[11px] sm:text-sm font-semibold leading-tight transition-colors bg-white border border-[#BCE3C5] rounded-xl text-stone-600 hover:bg-[#EBF7EE]/40 shadow-xs">
+              <span>Cahier de texte & Objectifs</span>
+            </button>
+          </div>
+
+          <!-- Rangée du bas : 2 boutons -->
+          <div class="grid grid-cols-2 gap-2">
+            <button onclick="switchTab('chat')" id="tab-chat" class="tab-btn flex items-center justify-center text-center px-2 sm:px-4 py-3 text-[11px] sm:text-sm font-semibold leading-tight transition-colors bg-[#BCE3C5] border border-[#4E8C61] rounded-xl text-[#285938] shadow-xs">
+              <span>Poser des questions</span>
+            </button>
+            <button onclick="switchTab('lexique')" id="tab-lexique" class="tab-btn flex items-center justify-center text-center px-2 sm:px-4 py-3 text-[11px] sm:text-sm font-semibold leading-tight transition-colors bg-white border border-[#BCE3C5] rounded-xl text-stone-600 hover:bg-[#EBF7EE]/40 shadow-xs">
+              <span>Lexique, Verbes & Grammaire IA</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-3 sm:px-6 py-5">
+
+      <!-- ONGLET 1 : POSER DES QUESTIONS -->
+      <section id="view-chat" class="view-section animate-fade-in">
+        <div class="bg-white rounded-3xl shadow-sm border-2 border-[#BCE3C5] overflow-hidden flex flex-col h-[70vh] min-h-[460px]">
+          <div class="bg-[#EBF7EE] px-5 py-3.5 border-b border-[#BCE3C5]/60 flex items-center justify-between">
+            <div>
+              <h2 class="font-bold text-[#2D5A3C] text-base">Parle avec Prof. Mathéo</h2>
+              <p class="text-xs text-[#4E8C61]">Pose n'importe quelle question sur la grammaire, le vocabulaire ou la culture italienne.</p>
+            </div>
+            <button onclick="clearChat()" class="text-xs text-[#4E8C61] hover:text-[#2D5A3C] underline font-medium shrink-0 ml-2">Effacer</button>
+          </div>
+
+          <div id="chat-messages" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-4 bg-[#FCFBF9]">
+            <!-- Les messages du chat s'afficheront ici dynamiquement avec la sauvegarde -->
+          </div>
+
+          <div class="px-4 sm:px-6 py-2.5 bg-white border-t border-stone-100 flex gap-2 overflow-x-auto">
+            <button onclick="askSuggestion('Comment se présenter en italien de façon naturelle ?')" class="shrink-0 text-xs bg-[#FDF0F1] hover:bg-[#F7C1C5]/50 text-[#C25962] px-3 py-1.5 rounded-full font-medium transition">Se présenter</button>
+            <button onclick="askSuggestion('Quelle est la différence entre sapere et conoscere ?')" class="shrink-0 text-xs bg-[#EBF7EE] hover:bg-[#BCE3C5]/50 text-[#4E8C61] px-3 py-1.5 rounded-full font-medium transition">Sapere vs Conoscere</button>
+            <button onclick="askSuggestion('Donne-moi 5 expressions idiomatiques italiennes très utilisées.')" class="shrink-0 text-xs bg-stone-100 hover:bg-stone-200/70 text-stone-700 px-3 py-1.5 rounded-full font-medium transition">Expressions courantes</button>
+            <button onclick="askSuggestion('Comment prononcer c, g, sc, gl et gn en italien ?')" class="shrink-0 text-xs bg-[#FDF0F1] hover:bg-[#F7C1C5]/50 text-[#C25962] px-3 py-1.5 rounded-full font-medium transition">Règles de prononciation</button>
+          </div>
+
+          <form onsubmit="handleChatSubmit(event)" class="p-3 sm:p-4 bg-white border-t border-stone-200/80 flex gap-2">
+            <input type="text" id="chat-input" placeholder="Écris ta question..." required
+              class="flex-1 bg-stone-50 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#BCE3C5] focus:border-[#4E8C61] transition" />
+            <button type="submit" id="chat-submit-btn"
+              class="bg-[#4E8C61] hover:bg-[#3E734E] text-white font-semibold px-4 sm:px-5 py-2.5 rounded-xl text-sm transition shadow-xs shrink-0 cursor-pointer">
+              <span>Envoyer</span>
+            </button>
+          </form>
+        </div>
+      </section>
+
+      <!-- ONGLET 2 : LEXIQUE, VERBES & GRAMMAIRE IA -->
+      <section id="view-lexique" class="view-section hidden animate-fade-in space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5]">
+          <div>
+            <span class="inline-block text-xs font-bold uppercase tracking-wider text-[#C25962] bg-[#FDF0F1] px-2.5 py-1 rounded-md mb-2">Assistant Référence IA</span>
+            <h2 class="text-lg sm:text-xl font-bold text-stone-800">Demande n'importe quelle règle, conjugaison ou liste de lexique</h2>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">Ex : <em>« Conjugue le verbe andare au présent »</em>, <em>« Les prépositions articulées »</em>, <em>« Le lexique de la gare »</em>...</p>
+          </div>
+
+          <form onsubmit="askGrammarAI(event)" class="mt-4 flex flex-col sm:flex-row gap-2.5">
+            <input type="text" id="lexique-ai-input" placeholder="Ex: Conjugue volere au conditionnel..." required
+              class="flex-1 bg-stone-50 border border-stone-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#BCE3C5] focus:border-[#4E8C61]" />
+            <button type="submit" id="lexique-ai-btn"
+              class="bg-[#4E8C61] hover:bg-[#3E734E] text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-xs shrink-0 cursor-pointer">
+              Générer avec l'IA
+            </button>
+          </form>
+
+          <div id="lexique-ai-output" class="hidden mt-5 pt-5 border-t border-stone-100">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#4E8C61] bg-[#EBF7EE] px-2.5 py-1 rounded-md">Réponse de Prof. Mathéo</span>
+              <button onclick="saveLexiqueToFiches()" class="text-xs font-semibold text-[#4E8C61] hover:underline">Enregistrer dans mes fiches</button>
+            </div>
+            <div id="lexique-ai-content" class="prose prose-sm max-w-none text-stone-700 leading-relaxed bg-[#FCFBF9] p-4 rounded-2xl border border-stone-200/80"></div>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5]">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-5 pb-4 border-b border-stone-100">
+            <div>
+              <h3 class="text-lg font-bold text-stone-800">Référentiel Essentiel d'Italien</h3>
+              <p class="text-xs text-stone-500">Verbes réguliers & irréguliers, règles de grammaire et lexique indispensable</p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <button onclick="filterReference('all')" id="ref-btn-all" class="ref-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#BCE3C5] text-[#285938]">Tout voir</button>
+              <button onclick="filterReference('verbes')" id="ref-btn-verbes" class="ref-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-600 hover:bg-stone-200">Verbes</button>
+              <button onclick="filterReference('grammaire')" id="ref-btn-grammaire" class="ref-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-600 hover:bg-stone-200">Grammaire</button>
+              <button onclick="filterReference('lexique')" id="ref-btn-lexique" class="ref-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-600 hover:bg-stone-200">Lexique</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="reference-grid">
+            <div data-cat="verbes" class="ref-card rounded-2xl border border-[#BCE3C5] bg-[#EBF7EE]/40 p-4 sm:p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#4E8C61] bg-white px-2.5 py-0.5 rounded-full border border-[#BCE3C5]">Verbes • Auxiliaires</span>
+              <h4 class="font-bold text-stone-800 text-base mt-2 mb-3">Essere (Être) & Avere (Avoir) — Présent</h4>
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <div class="bg-white p-3 rounded-xl border border-stone-200/70">
+                  <p class="font-bold text-[#4E8C61] mb-1.5">ESSERE (Être)</p>
+                  <ul class="space-y-1 text-stone-700">
+                    <li>Io <strong>sono</strong></li>
+                    <li>Tu <strong>sei</strong></li>
+                    <li>Lui/Lei <strong>è</strong></li>
+                    <li>Noi <strong>siamo</strong></li>
+                    <li>Voi <strong>siete</strong></li>
+                    <li>Loro <strong>sono</strong></li>
+                  </ul>
+                </div>
+                <div class="bg-white p-3 rounded-xl border border-stone-200/70">
+                  <p class="font-bold text-[#C25962] mb-1.5">AVERE (Avoir)</p>
+                  <ul class="space-y-1 text-stone-700">
+                    <li>Io <strong>ho</strong></li>
+                    <li>Tu <strong>hai</strong></li>
+                    <li>Lui/Lei <strong>ha</strong></li>
+                    <li>Noi <strong>abbiamo</strong></li>
+                    <li>Voi <strong>avete</strong></li>
+                    <li>Loro <strong>hanno</strong></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div data-cat="verbes" class="ref-card rounded-2xl border border-[#BCE3C5] bg-[#EBF7EE]/40 p-4 sm:p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#4E8C61] bg-white px-2.5 py-0.5 rounded-full border border-[#BCE3C5]">Verbes • Présent régulier</span>
+              <h4 class="font-bold text-stone-800 text-base mt-2 mb-3">Les 3 groupes : -ARE, -ERE, -IRE</h4>
+              <div class="overflow-x-auto bg-white rounded-xl border border-stone-200/70">
+                <table class="w-full text-xs text-left">
+                  <thead class="bg-stone-50 text-stone-600 border-b border-stone-200">
+                    <tr>
+                      <th class="p-2">Pronom</th>
+                      <th class="p-2 text-[#4E8C61]">Parl<strong>are</strong></th>
+                      <th class="p-2 text-stone-700">Prend<strong>ere</strong></th>
+                      <th class="p-2 text-[#C25962]">Dorm<strong>ire</strong></th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-stone-100 text-stone-700">
+                    <tr><td class="p-2 font-medium">Io</td><td class="p-2">parl<strong>o</strong></td><td class="p-2">prend<strong>o</strong></td><td class="p-2">dorm<strong>o</strong></td></tr>
+                    <tr><td class="p-2 font-medium">Tu</td><td class="p-2">parl<strong>i</strong></td><td class="p-2">prend<strong>i</strong></td><td class="p-2">dorm<strong>i</strong></td></tr>
+                    <tr><td class="p-2 font-medium">Lui/Lei</td><td class="p-2">parl<strong>a</strong></td><td class="p-2">prend<strong>e</strong></td><td class="p-2">dorm<strong>e</strong></td></tr>
+                    <tr><td class="p-2 font-medium">Noi</td><td class="p-2">parl<strong>iamo</strong></td><td class="p-2">prend<strong>iamo</strong></td><td class="p-2">dorm<strong>iamo</strong></td></tr>
+                    <tr><td class="p-2 font-medium">Voi</td><td class="p-2">parl<strong>ate</strong></td><td class="p-2">prend<strong>ete</strong></td><td class="p-2">dorm<strong>ite</strong></td></tr>
+                    <tr><td class="p-2 font-medium">Loro</td><td class="p-2">parl<strong>ano</strong></td><td class="p-2">prend<strong>ono</strong></td><td class="p-2">dorm<strong>ono</strong></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p class="text-[11px] text-stone-500 mt-2">Note : Certains verbes en <em>-ire</em> ajoutent <strong>-isc-</strong> (ex: <em>capire → io capisco, tu capisci...</em>).</p>
+            </div>
+
+            <div data-cat="verbes" class="ref-card rounded-2xl border border-[#BCE3C5] bg-[#EBF7EE]/40 p-4 sm:p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#4E8C61] bg-white px-2.5 py-0.5 rounded-full border border-[#BCE3C5]">Verbes • Irréguliers clés</span>
+              <h4 class="font-bold text-stone-800 text-base mt-2 mb-3">Andare (Aller), Fare (Faire), Volere (Vouloir)</h4>
+              <div class="grid grid-cols-3 gap-2 text-xs">
+                <div class="bg-white p-2.5 rounded-xl border border-stone-200/70">
+                  <p class="font-bold text-stone-800 mb-1">ANDARE</p>
+                  <p>vado, vai, va, andiamo, andate, vanno</p>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-stone-200/70">
+                  <p class="font-bold text-stone-800 mb-1">FARE</p>
+                  <p>faccio, fai, fa, facciamo, fate, fanno</p>
+                </div>
+                <div class="bg-white p-2.5 rounded-xl border border-stone-200/70">
+                  <p class="font-bold text-stone-800 mb-1">VOLERE</p>
+                  <p>voglio, vuoi, vuole, vogliamo, volete, vogliono</p>
+                </div>
+              </div>
+            </div>
+
+            <div data-cat="grammaire" class="ref-card rounded-2xl border border-[#BCE3C5] bg-[#EBF7EE]/40 p-4 sm:p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#4E8C61] bg-white px-2.5 py-0.5 rounded-full border border-[#BCE3C5]">Grammaire • Les articles</span>
+              <h4 class="font-bold text-stone-800 text-base mt-2 mb-3">Les articles définis (Le, La, Les)</h4>
+              <div class="space-y-2 text-xs text-stone-700 bg-white p-3.5 rounded-xl border border-stone-200/70">
+                <p><strong class="text-[#4E8C61]">Masculin singulier :</strong> <strong>il</strong> (devant consonne : <em>il libro</em>), <strong>l'</strong> (devant voyelle : <em>l'amico</em>), <strong>lo</strong> (devant s+consonne, z, gn, ps : <em>lo studente, lo zaino</em>).</p>
+                <p><strong class="text-[#4E8C61]">Masculin pluriel :</strong> <strong>i</strong> (pluriel de <em>il</em> : <em>i libri</em>), <strong>gli</strong> (pluriel de <em>l'</em> et <em>lo</em> : <em>gli amici, gli studenti</em>).</p>
+                <p><strong class="text-[#C25962]">Féminin singulier :</strong> <strong>la</strong> (devant consonne : <em>la casa</em>), <strong>l'</strong> (devant voyelle : <em>l'amica</em>).</p>
+                <p><strong class="text-[#C25962]">Féminin pluriel :</strong> <strong>le</strong> (toujours : <em>le case, le amiche</em>).</p>
+              </div>
+            </div>
+
+            <div data-cat="grammaire" class="ref-card rounded-2xl border border-[#BCE3C5] bg-[#EBF7EE]/40 p-4 sm:p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#4E8C61] bg-white px-2.5 py-0.5 rounded-full border border-[#BCE3C5]">Grammaire • Accords & Sons</span>
+              <h4 class="font-bold text-stone-800 text-base mt-2 mb-3">Singulier / Pluriel & Prononciation</h4>
+              <div class="space-y-2 text-xs text-stone-700 bg-white p-3.5 rounded-xl border border-stone-200/70">
+                <p><strong>Terminaisons :</strong> Masculin <strong>-o → -i</strong> (<em>ragazzo → ragazzi</em>) | Féminin <strong>-a → -e</strong> (<em>ragazza → ragazze</em>) | Mixte <strong>-e → -i</strong> (<em>studente → studenti</em>).</p>
+                <p><strong>Sons clés :</strong> <strong>ce / ci</strong> = « tché / tchi » (<em>ciao</em>) | <strong>che / chi</strong> = « ké / ki » (<em>chiave</em>) | <strong>gn</strong> = « gn » (<em>gnocchi</em>) | <strong>gli</strong> = « lli » mouillé (<em>famiglia</em>) | <strong>u</strong> = « ou ».</p>
+              </div>
+            </div>
+
+            <div data-cat="lexique" class="ref-card rounded-2xl border border-[#BCE3C5] bg-[#EBF7EE]/40 p-4 sm:p-5">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-[#4E8C61] bg-white px-2.5 py-0.5 rounded-full border border-[#BCE3C5]">Lexique • Survie & Politesse</span>
+              <h4 class="font-bold text-stone-800 text-base mt-2 mb-3">Mots indispensables du quotidien</h4>
+              <div class="grid grid-cols-2 gap-2 text-xs bg-white p-3.5 rounded-xl border border-stone-200/70 text-stone-700">
+                <div><strong>Buongiorno</strong> : Bonjour</div>
+                <div><strong>Buonasera</strong> : Bonsoir</div>
+                <div><strong>Per favore</strong> : S'il te/vous plaît</div>
+                <div><strong>Grazie mille</strong> : Merci beaucoup</div>
+                <div><strong>Prego</strong> : De rien / Je vous en prie</div>
+                <div><strong>Mi scusi / Scusa</strong> : Pardon / Excuse-moi</div>
+                <div><strong>Quanto costa?</strong> : Combien ça coûte ?</div>
+                <div><strong>Non capisco</strong> : Je ne comprends pas</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ONGLET 3 : EXERCICES IA -->
+      <section id="view-exercices" class="view-section hidden animate-fade-in space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5]">
+          <h2 class="text-xl font-bold text-stone-800 mb-1">Générateur d'Exercices sur Mesure</h2>
+          <p class="text-sm text-stone-500 mb-5">Choisis un thème et un niveau, l'IA te prépare un quiz interactif avec correction détaillée.</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-semibold text-stone-600 uppercase tracking-wider mb-1.5">Thème</label>
+              <select id="exo-topic" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#BCE3C5]">
+                <option value="Les verbes être (essere) et avoir (avere) au présent">Verbes Essere & Avere</option>
+                <option value="Les articles définis et indéfinis en italien">Les articles (il, lo, la, un, una...)</option>
+                <option value="Le vocabulaire du restaurant et de la nourriture">Au restaurant & Gastronomie</option>
+                <option value="La conjugaison des verbes réguliers en -ARE, -ERE, -IRE au présent">Conjugaison au présent</option>
+                <option value="Le passé composé (passato prossimo) avec essere et avere">Le Passé Composé</option>
+                <option value="Les prépositions simples et articulées (di, a, da, in, su)">Les prépositions</option>
+                <option value="Voyager en Italie : gare, hôtel et directions">Voyage & Directions</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold text-stone-600 uppercase tracking-wider mb-1.5">Niveau</label>
+              <select id="exo-level" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3.5 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#BCE3C5]">
+                <option value="Débutant (A1)">Débutant (A1)</option>
+                <option value="Élémentaire (A2)">Élémentaire (A2)</option>
+                <option value="Intermédiaire (B1)">Intermédiaire (B1)</option>
+                <option value="Avancé (B2)">Avancé (B2)</option>
+              </select>
+            </div>
+
+            <div class="flex items-end">
+              <button onclick="generateExercises()" id="btn-gen-exo"
+                class="w-full bg-[#4E8C61] hover:bg-[#3E734E] text-white font-semibold py-2.5 px-4 rounded-xl text-sm transition shadow-xs flex items-center justify-center gap-2 cursor-pointer">
+                <span>Générer 4 exercices</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div id="exo-loading" class="hidden bg-white rounded-3xl p-12 text-center border-2 border-[#BCE3C5] shadow-sm">
+          <div class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#EBF7EE] text-[#4E8C61] font-semibold text-sm mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="ml-1">Préparation de tes exercices...</span>
+          </div>
+          <p class="text-xs text-stone-400">Prof. Mathéo rédige tes questions personnalisées.</p>
+        </div>
+
+        <div id="exo-container" class="space-y-4"></div>
+      </section>
+
+      <!-- ONGLET 4 : FICHES LEÇONS -->
+      <section id="view-fiches" class="view-section hidden animate-fade-in space-y-6">
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5]">
+          <h2 class="text-xl font-bold text-stone-800 mb-1">Créateur de Fiches Leçons</h2>
+          <p class="text-sm text-stone-500 mb-4">Indique un sujet de grammaire ou de vocabulaire, l'IA génère une fiche claire, structurée et mémorisable.</p>
+
+          <form onsubmit="generateLesson(event)" class="flex flex-col sm:flex-row gap-3">
+            <input type="text" id="lesson-topic-input" placeholder="Ex: Les adjectifs possessifs, Les nombres de 1 à 100, Le futur simple..." required
+              class="flex-1 bg-stone-50 border border-stone-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#BCE3C5] focus:border-[#4E8C61]" />
+            <button type="submit" id="btn-gen-lesson"
+              class="bg-[#4E8C61] hover:bg-[#3E734E] text-white font-semibold px-6 py-3 rounded-xl text-sm transition shadow-xs flex items-center justify-center gap-2 shrink-0 cursor-pointer">
+              <span>Créer la fiche</span>
+            </button>
+          </form>
+
+          <div class="mt-3 flex flex-wrap gap-2">
+            <span class="text-xs text-stone-400 py-1">Idées :</span>
+            <button type="button" onclick="quickLesson('Les pronoms personnels sujets et toniques')" class="text-xs bg-stone-100 hover:bg-[#EBF7EE] hover:text-[#4E8C61] text-stone-600 px-2.5 py-1 rounded-lg transition">Pronoms personnels</button>
+            <button type="button" onclick="quickLesson('Le pluriel des noms et adjectifs en italien')" class="text-xs bg-stone-100 hover:bg-[#EBF7EE] hover:text-[#4E8C61] text-stone-600 px-2.5 py-1 rounded-lg transition">Le pluriel</button>
+            <button type="button" onclick="quickLesson('Exprimer l’heure, la date et les jours de la semaine')" class="text-xs bg-stone-100 hover:bg-[#EBF7EE] hover:text-[#4E8C61] text-stone-600 px-2.5 py-1 rounded-lg transition">L'heure & la date</button>
+            <button type="button" onclick="quickLesson('Le verbe piacere (aimer / plaire) et son fonctionnement')" class="text-xs bg-stone-100 hover:bg-[#EBF7EE] hover:text-[#4E8C61] text-stone-600 px-2.5 py-1 rounded-lg transition">Le verbe Piacere</button>
+          </div>
+        </div>
+
+        <div id="lesson-loading" class="hidden bg-white rounded-3xl p-12 text-center border-2 border-[#BCE3C5] shadow-sm">
+          <div class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#EBF7EE] text-[#4E8C61] font-semibold text-sm mb-3">
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="ml-1">Rédaction de la fiche en cours...</span>
+          </div>
+        </div>
+
+        <div id="lesson-current" class="hidden bg-white rounded-3xl shadow-sm border-2 border-[#BCE3C5] overflow-hidden">
+          <div class="bg-[#EBF7EE] px-6 py-4 flex items-center justify-between border-b border-[#BCE3C5]">
+            <span class="text-xs font-bold uppercase tracking-wider text-[#4E8C61]">Nouvelle Fiche Générée</span>
+            <button onclick="saveCurrentLesson()" id="btn-save-lesson" class="bg-[#4E8C61] hover:bg-[#3E734E] text-white text-xs font-semibold px-3.5 py-1.5 rounded-lg transition shadow-xs cursor-pointer">
+              Sauvegarder dans mon classeur
+            </button>
+          </div>
+          <div id="lesson-content" class="p-6 sm:p-8 prose prose-stone max-w-none text-sm leading-relaxed"></div>
+        </div>
+
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5]">
+          <h3 class="text-base font-bold text-stone-700 mb-3 flex items-center gap-2">
+            <span>Mon Classeur de Fiches</span>
+            <span id="saved-lessons-count" class="text-xs bg-stone-200 text-stone-700 px-2 py-0.5 rounded-full">0</span>
+          </h3>
+          <div id="saved-lessons-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+      </section>
+
+      <!-- ONGLET 5 : CAHIER DE TEXTE & OBJECTIFS -->
+      <section id="view-objectifs" class="view-section hidden animate-fade-in space-y-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="md:col-span-2 bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5]">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h2 class="text-xl font-bold text-stone-800">Mon Cahier de Texte</h2>
+                <p class="text-xs text-stone-500">Note tes devoirs, tes révisions et coche-les une fois accomplis.</p>
+              </div>
+              <button onclick="suggestGoalWithAI()" id="btn-ai-goal" class="text-xs bg-[#EBF7EE] hover:bg-[#BCE3C5]/60 text-[#4E8C61] font-semibold px-3 py-2 rounded-xl border border-[#BCE3C5] transition flex items-center gap-1.5 shrink-0 cursor-pointer">
+                <span>Suggérer un devoir IA</span>
+              </button>
+            </div>
+
+            <form onsubmit="addGoal(event)" class="flex flex-col sm:flex-row gap-2.5 mb-6">
+              <input type="text" id="goal-input" placeholder="Ajouter un devoir (ex: Apprendre 15 verbes irréguliers)..." required
+                class="flex-1 bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[#BCE3C5]" />
+              <input type="date" id="goal-date"
+                class="bg-stone-50 border border-stone-200 rounded-xl px-3 py-2.5 text-sm text-stone-600 focus:outline-none focus:ring-2 focus:ring-[#BCE3C5]" />
+              <button type="submit" class="bg-[#4E8C61] hover:bg-[#3E734E] text-white font-semibold px-5 py-2.5 rounded-xl text-sm transition shadow-xs shrink-0 cursor-pointer">
+                Ajouter
+              </button>
+            </form>
+
+            <div id="goals-list" class="space-y-2.5"></div>
+          </div>
+
+          <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5] flex flex-col justify-between">
+            <div>
+              <h3 class="font-bold text-stone-800 text-base mb-1">Ta Progression</h3>
+              <p class="text-xs text-stone-500 mb-6">Chaque petit pas compte : <em>Piano piano si va lontano !</em></p>
+
+              <div class="bg-[#FCFBF9] border border-stone-200/80 rounded-2xl p-4 mb-4">
+                <div class="flex justify-between items-end mb-2">
+                  <span class="text-xs font-semibold text-stone-500 uppercase">Objectifs atteints</span>
+                  <span id="progress-text" class="text-2xl font-extrabold text-[#4E8C61]">0%</span>
+                </div>
+                <div class="w-full h-3 bg-stone-200 rounded-full overflow-hidden">
+                  <div id="progress-bar" class="h-full bg-gradient-to-r from-[#98D8AA] to-[#4E8C61] transition-all duration-500" style="width: 0%"></div>
+                </div>
+                <p id="progress-subtext" class="text-xs text-stone-500 mt-2">0 sur 0 devoirs terminés</p>
+              </div>
+            </div>
+
+            <div class="bg-[#EBF7EE] border border-[#BCE3C5] rounded-2xl p-4">
+              <p class="text-xs font-bold text-[#4E8C61] uppercase tracking-wider mb-1">Proverbe du jour</p>
+              <p class="font-serif-italian italic text-stone-800 text-sm">« Chi dorme non piglia pesci. »</p>
+              <p class="text-xs text-stone-600 mt-1">Qui dort n'attrape pas de poissons (L'avenir appartient à ceux qui se lèvent tôt).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Modal Clé API -->
+  <div id="api-modal" class="hidden fixed inset-0 bg-black/40 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-xl border border-stone-200">
+      <h3 class="text-lg font-bold text-stone-800 mb-1">Configurer la clé API Gemini</h3>
+      <p class="text-xs text-stone-500 mb-4 leading-relaxed">
+        Pour utiliser l'IA en local sur ton ordinateur ou téléphone, colle une clé API gratuite obtenue sur <strong>Google AI Studio</strong> (aistudio.google.com). Elle reste enregistrée uniquement dans ton navigateur.
+      </p>
+      <input type="password" id="api-key-input" placeholder="AIzaSy..." class="w-full bg-stone-50 border border-stone-200 rounded-xl px-4 py-2.5 text-sm mb-4 focus:outline-none focus:ring-2 focus:ring-[#BCE3C5]" />
+      <div class="flex justify-end gap-2">
+        <button onclick="closeApiModal()" class="px-4 py-2 text-xs font-semibold text-stone-600 hover:bg-stone-100 rounded-xl">Fermer</button>
+        <button onclick="saveApiKey()" class="px-4 py-2 text-xs font-semibold bg-[#4E8C61] text-white rounded-xl hover:bg-[#3E734E]">Enregistrer</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal lecture fiche sauvegardée -->
+  <div id="lesson-modal" class="hidden fixed inset-0 bg-black/40 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-xl overflow-hidden">
+      <div class="bg-[#EBF7EE] px-6 py-4 flex items-center justify-between border-b border-[#BCE3C5]">
+        <h3 id="modal-lesson-title" class="font-bold text-[#2D5A3C]">Fiche</h3>
+        <button onclick="closeLessonModal()" class="text-stone-500 hover:text-stone-800 font-bold text-lg px-2">&times;</button>
+      </div>
+      <div id="modal-lesson-body" class="p-6 overflow-y-auto text-sm leading-relaxed text-stone-700 space-y-3"></div>
+    </div>
+  </div>
+
+  <script>
+    // Gestion Mode Sombre
+    function updateDarkIcon() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const icons = [document.getElementById('dark-icon'), document.getElementById('dark-icon-mob')];
+      
+      icons.forEach(icon => {
+        if (!icon) return;
+        if (isDark) {
+          icon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />`;
+        } else {
+          icon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />`;
+        }
+      });
+    }
+
+    function toggleDarkMode() {
+      const html = document.documentElement;
+      if (html.classList.contains('dark')) {
+        html.classList.remove('dark');
+        localStorage.setItem('italiano_theme', 'light');
+      } else {
+        html.classList.add('dark');
+        localStorage.setItem('italiano_theme', 'dark');
+      }
+      updateDarkIcon();
+    }
+
+    if (localStorage.getItem('italiano_theme') === 'dark') {
+      document.documentElement.classList.add('dark');
+    }
+    updateDarkIcon();
+
+    // Gestion Clé API
+    let apiKey = localStorage.getItem('italiano_gemini_key') || "";
+
+    function openApiModal() {
+      document.getElementById('api-key-input').value = apiKey;
+      document.getElementById('api-modal').classList.remove('hidden');
+    }
+    function closeApiModal() {
+      document.getElementById('api-modal').classList.add('hidden');
+    }
+    function saveApiKey() {
+      apiKey = document.getElementById('api-key-input').value.trim();
+      localStorage.setItem('italiano_gemini_key', apiKey);
+      closeApiModal();
+    }
+
+    const MODEL_NAME = "gemini-2.5-flash";
+
+    async function callGemini(prompt, systemInstruction = "", jsonSchema = null) {
+      if (!apiKey) {
+        openApiModal();
+        throw new Error("Clé API manquante. Configure ta clé API Gemini gratuite en cliquant sur l'engrenage en haut.");
+      }
+
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL_NAME}:generateContent?key=${apiKey}`;
+      const payload = {
+        contents: [{ parts: [{ text: prompt }] }],
+        systemInstruction: {
+          parts: [{
+            text: systemInstruction || "Tu es Prof. Mathéo, un professeur d'italien chaleureux, pédagogue et encourageant qui s'adresse à un étudiant francophone. Tu réponds en français clair avec des exemples authentiques en italien."
+          }]
+        }
+      };
+
+      if (jsonSchema) {
+        payload.generationConfig = {
+          responseMimeType: "application/json",
+          responseSchema: jsonSchema
+        };
+      }
+
+      const response = await fetch(url, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload)
+      });
+
+      if (!response.ok) {
+        throw new Error("Erreur API (" + response.status + "). Vérifie ta clé API.");
+      }
+      const data = await response.json();
+      return data.candidates?.[0]?.content?.parts?.[0]?.text || "";
+    }
+
+    function formatMarkdown(text) {
+      return text
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/^### (.*$)/gim, '<h4 class="text-base font-bold text-[#4E8C61] mt-4 mb-1.5">$1</h4>')
+        .replace(/^## (.*$)/gim, '<h3 class="text-lg font-bold text-stone-800 mt-5 mb-2 border-b border-stone-200 pb-1">$1</h3>')
+        .replace(/^# (.*$)/gim, '<h2 class="text-xl font-bold text-stone-900 mt-4 mb-2">$1</h2>')
+        .replace(/\*\*(.*?)\*\*/g, '<strong class="font-semibold text-stone-900">$1</strong>')
+        .replace(/\*(.*?)\*/g, '<em class="italic text-[#C25962]">$1</em>')
+        .replace(/^\s*[-*]\s+(.*$)/gim, '<li class="ml-4 list-disc my-1">$1</li>')
+        .replace(/\n\n/g, '</p><p class="my-2">')
+        .replace(/\n/g, '<br>');
+    }
+
+    // Navigation entre les onglets
+    function switchTab(tabName) {
+      document.querySelectorAll('.view-section').forEach(sec => sec.classList.add('hidden'));
+      document.getElementById(`view-${tabName}`).classList.remove('hidden');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.classList.remove('bg-[#BCE3C5]', 'text-[#285938]', 'border-[#4E8C61]');
+        btn.classList.add('bg-white', 'text-stone-600', 'border-[#BCE3C5]');
+      });
+
+      const activeBtn = document.getElementById(`tab-${tabName}`);
+      activeBtn.classList.remove('bg-white', 'text-stone-600');
+      activeBtn.classList.add('bg-[#BCE3C5]', 'text-[#285938]', 'border-[#4E8C61]');
+    }
+
+    // --- ONGLET 1 : CHAT (AVEC SAUVEGARDE LOCALE) ---
+    let chatHistory = JSON.parse(localStorage.getItem('italiano_chat_history') || 'null') || [];
+
+    function renderChatHistory() {
+      const container = document.getElementById('chat-messages');
+      if (chatHistory.length === 0) {
+        container.innerHTML = `
+          <div class="flex items-start gap-3">
+            <div class="w-9 h-9 rounded-full bg-[#BCE3C5] text-[#2D5A3C] font-bold flex items-center justify-center shrink-0 text-sm shadow-xs">PM</div>
+            <div class="bg-white border border-stone-200/90 rounded-2xl rounded-tl-none p-4 shadow-xs max-w-[85%] text-sm leading-relaxed text-stone-700">
+              <p class="font-semibold text-[#4E8C61] mb-1">Ciao ! Benvenuto !</p>
+              <p>Je suis <strong>Prof. Mathéo</strong>, ton assistant pour apprendre l'italien. Tu veux savoir comment rouler les « R », la différence entre <em>essere</em> et <em>avere</em>, ou comment commander un vrai café à Rome ? Demande-moi tout !</p>
+            </div>
+          </div>`;
+        return;
+      }
+
+      container.innerHTML = chatHistory.map(msg => {
+        if (msg.sender === 'user') {
+          return `
+            <div class="flex items-start justify-end gap-3 animate-fade-in">
+              <div class="bg-[#FDF0F1] border border-[#F7C1C5] text-stone-800 rounded-2xl rounded-tr-none p-4 shadow-xs max-w-[80%] text-sm leading-relaxed">
+                ${msg.text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")}
+              </div>
+            </div>`;
+        } else {
+          return `
+            <div class="flex items-start gap-3 animate-fade-in">
+              <div class="w-9 h-9 rounded-full bg-[#BCE3C5] text-[#2D5A3C] font-bold flex items-center justify-center shrink-0 text-sm shadow-xs">PM</div>
+              <div class="bg-white border border-stone-200/90 rounded-2xl rounded-tl-none p-4 shadow-xs max-w-[85%] text-sm leading-relaxed text-stone-700 space-y-2">
+                ${formatMarkdown(msg.text)}
+              </div>
+            </div>`;
+        }
+      }).join('');
+      container.scrollTop = container.scrollHeight;
+    }
+
+    function askSuggestion(question) {
+      document.getElementById('chat-input').value = question;
+      handleChatSubmit(new Event('submit'));
+    }
+
+    function clearChat() {
+      chatHistory = [];
+      localStorage.removeItem('italiano_chat_history');
+      renderChatHistory();
+    }
+
+    async function handleChatSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('chat-input');
+      const message = input.value.trim();
+      if (!message) return;
+
+      input.value = '';
+      chatHistory.push({ sender: 'user', text: message });
+      localStorage.setItem('italiano_chat_history', JSON.stringify(chatHistory));
+      renderChatHistory();
+
+      const typingId = 'typing-' + Date.now();
+      const container = document.getElementById('chat-messages');
+      container.insertAdjacentHTML('beforeend', `
+        <div id="${typingId}" class="flex items-start gap-3 animate-fade-in">
+          <div class="w-9 h-9 rounded-full bg-[#BCE3C5] text-[#2D5A3C] font-bold flex items-center justify-center shrink-0 text-sm">PM</div>
+          <div class="bg-white border border-stone-200 rounded-2xl rounded-tl-none px-4 py-3 shadow-xs flex items-center gap-1.5">
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+            <span class="w-2 h-2 rounded-full bg-[#4E8C61] typing-dot"></span>
+          </div>
+        </div>
+      `);
+      container.scrollTop = container.scrollHeight;
+
+      try {
+        const historyPrompt = chatHistory.slice(-6).map(m => `${m.sender === 'user' ? 'Étudiant' : 'Prof. Mathéo'}: ${m.text}`).join('\n');
+        const prompt = `Historique de conversation:\n${historyPrompt}\n\nRéponds à la dernière question de l'étudiant avec clarté, exemples en italien traduits, et un ton bienveillant.`;
+        const reply = await callGemini(prompt);
+        document.getElementById(typingId)?.remove();
+        chatHistory.push({ sender: 'ai', text: reply });
+        localStorage.setItem('italiano_chat_history', JSON.stringify(chatHistory));
+        renderChatHistory();
+      } catch (err) {
+        document.getElementById(typingId)?.remove();
+        chatHistory.push({ sender: 'ai', text: err.message });
+        localStorage.setItem('italiano_chat_history', JSON.stringify(chatHistory));
+        renderChatHistory();
+      }
+    }
+
+    // --- ONGLET 2 : LEXIQUE, VERBES & GRAMMAIRE IA ---
+    let lastLexiqueQuery = "";
+    let lastLexiqueRaw = "";
+
+    function filterReference(cat) {
+      document.querySelectorAll('.ref-filter-btn').forEach(btn => {
+        btn.className = "ref-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 text-stone-600 hover:bg-stone-200";
+      });
+      const active = document.getElementById(`ref-btn-${cat}`);
+      active.className = "ref-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#BCE3C5] text-[#285938]";
+
+      document.querySelectorAll('.ref-card').forEach(card => {
+        if (cat === 'all' || card.dataset.cat === cat) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    async function askGrammarAI(e) {
+      e.preventDefault();
+      const input = document.getElementById('lexique-ai-input');
+      const query = input.value.trim();
+      if (!query) return;
+
+      const btn = document.getElementById('lexique-ai-btn');
+      const outBox = document.getElementById('lexique-ai-output');
+      const outContent = document.getElementById('lexique-ai-content');
+
+      btn.disabled = true;
+      btn.textContent = "Recherche...";
+      outBox.classList.remove('hidden');
+      outContent.innerHTML = `<p class="text-xs text-stone-500">Prof. Mathéo prépare la règle / conjugaison / liste demandée...</p>`;
+
+      try {
+        const prompt = `L'étudiant demande une référence précise en italien : "${query}".
+Fournis une réponse ultra-claire et structurée (tableaux de conjugaison complets si c'est un verbe, règle + exceptions + exemples traduits si c'est de la grammaire, ou liste thématique avec genre/prononciation si c'est du lexique). Utilise Markdown.`;
+        const res = await callGemini(prompt);
+        lastLexiqueQuery = query;
+        lastLexiqueRaw = res;
+        outContent.innerHTML = formatMarkdown(res);
+      } catch (err) {
+        outContent.innerHTML = `<p class="text-[#C25962] text-sm">${err.message}</p>`;
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Générer avec l'IA";
+      }
+    }
+
+    function saveLexiqueToFiches() {
+      if (!lastLexiqueRaw) return;
+      savedLessons.unshift({
+        id: Date.now(),
+        title: lastLexiqueQuery,
+        content: lastLexiqueRaw,
+        date: new Date().toLocaleDateString('fr-FR')
+      });
+      localStorage.setItem('italiano_lessons', JSON.stringify(savedLessons));
+      renderSavedLessons();
+      alert("Enregistré dans ton classeur de fiches !");
+    }
+
+    // --- ONGLET 3 : EXERCICES ---
+    let currentExercises = [];
+
+    async function generateExercises() {
+      const topic = document.getElementById('exo-topic').value;
+      const level = document.getElementById('exo-level').value;
+      const btn = document.getElementById('btn-gen-exo');
+      const loader = document.getElementById('exo-loading');
+      const container = document.getElementById('exo-container');
+
+      btn.disabled = true;
+      container.innerHTML = '';
+      loader.classList.remove('hidden');
+
+      const schema = {
+        type: "ARRAY",
+        items: {
+          type: "OBJECT",
+          properties: {
+            question: { type: "STRING" },
+            options: { type: "ARRAY", items: { type: "STRING" } },
+            correctIndex: { type: "INTEGER" },
+            explanation: { type: "STRING" }
+          },
+          required: ["question", "options", "correctIndex", "explanation"]
+        }
+      };
+
+      const prompt = `Crée exactement 4 questions à choix multiples (QCM) en italien pour un élève francophone.
+Thème : ${topic}. Niveau : ${level}.
+Chaque question doit avoir 4 options dont une seule bonne réponse.`;
+
+      try {
+        const jsonText = await callGemini(prompt, "Tu es un créateur d'exercices pédagogiques d'italien.", schema);
+        currentExercises = JSON.parse(jsonText);
+        renderExercises();
+      } catch (err) {
+        container.innerHTML = `<div class="bg-[#FDF0F1] text-[#C25962] p-4 rounded-2xl text-sm">${err.message}</div>`;
+      } finally {
+        loader.classList.add('hidden');
+        btn.disabled = false;
+      }
+    }
+
+    function renderExercises() {
+      const container = document.getElementById('exo-container');
+      container.innerHTML = currentExercises.map((exo, qIdx) => `
+        <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-sm border-2 border-[#BCE3C5] animate-fade-in" id="exo-card-${qIdx}">
+          <div class="flex items-center justify-between mb-3">
+            <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-[#EBF7EE] text-[#4E8C61]">Question ${qIdx + 1} / ${currentExercises.length}</span>
+          </div>
+          <p class="font-semibold text-stone-800 text-base mb-4">${exo.question}</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            ${exo.options.map((opt, oIdx) => `
+              <button onclick="checkAnswer(${qIdx}, ${oIdx})" id="exo-${qIdx}-opt-${oIdx}"
+                class="exo-opt-${qIdx} text-left px-4 py-3 rounded-xl border border-stone-200 hover:border-[#4E8C61] hover:bg-[#EBF7EE]/40 text-sm font-medium text-stone-700 transition cursor-pointer">
+                <span class="font-bold text-stone-400 mr-2">${['A', 'B', 'C', 'D'][oIdx]}.</span> ${opt}
+              </button>
+            `).join('')}
+          </div>
+          <div id="exo-feedback-${qIdx}" class="hidden mt-4 p-3.5 rounded-xl text-sm"></div>
+        </div>
+      `).join('');
+    }
+
+    function checkAnswer(qIdx, selectedIdx) {
+      const exo = currentExercises[qIdx];
+      const buttons = document.querySelectorAll(`.exo-opt-${qIdx}`);
+      buttons.forEach(b => b.disabled = true);
+
+      const isCorrect = selectedIdx === exo.correctIndex;
+      const selectedBtn = document.getElementById(`exo-${qIdx}-opt-${selectedIdx}`);
+      const correctBtn = document.getElementById(`exo-${qIdx}-opt-${exo.correctIndex}`);
+      const feedback = document.getElementById(`exo-feedback-${qIdx}`);
+
+      if (isCorrect) {
+        selectedBtn.classList.add('bg-[#BCE3C5]', 'border-[#4E8C61]', 'text-[#1E462B]');
+        feedback.className = "mt-4 p-3.5 rounded-xl text-sm bg-[#EBF7EE] text-[#2D5A3C] border border-[#BCE3C5]";
+        feedback.innerHTML = `<strong>Bravissimo !</strong> ${exo.explanation}`;
+      } else {
+        selectedBtn.classList.add('bg-[#F7C1C5]', 'border-[#C25962]', 'text-[#7A272E]');
+        correctBtn.classList.add('bg-[#BCE3C5]/60', 'border-[#4E8C61]', 'text-[#1E462B]');
+        feedback.className = "mt-4 p-3.5 rounded-xl text-sm bg-[#FDF0F1] text-[#9E3B43] border border-[#F7C1C5]";
+        feedback.innerHTML = `<strong>Pas tout à fait !</strong> ${exo.explanation}`;
+      }
+      feedback.classList.remove('hidden');
+    }
+
+    // --- ONGLET 4 : FICHES LEÇONS ---
+    let currentLessonData = null;
+    let savedLessons = JSON.parse(localStorage.getItem('italiano_lessons') || '[]');
+
+    function quickLesson(topic) {
+      document.getElementById('lesson-topic-input').value = topic;
+      generateLesson(new Event('submit'));
+    }
+
+    async function generateLesson(e) {
+      e.preventDefault();
+      const topic = document.getElementById('lesson-topic-input').value.trim();
+      if (!topic) return;
+
+      const btn = document.getElementById('btn-gen-lesson');
+      const loader = document.getElementById('lesson-loading');
+      const currentBox = document.getElementById('lesson-current');
+
+      btn.disabled = true;
+      currentBox.classList.add('hidden');
+      loader.classList.remove('hidden');
+
+      const prompt = `Rédige une fiche de révision d'italien complète, claire et esthétique sur le thème : "${topic}".
+Structure la fiche en Markdown avec :
+1. Un titre clair
+2. La règle expliquée simplement
+3. Les formes / conjugaisons / vocabulaire clé en liste à puces
+4. 4 exemples concrets en italien avec leur traduction en français
+5. Une astuce mnémotechnique ("Il consiglio di Mathéo").`;
+
+      try {
+        const content = await callGemini(prompt);
+        currentLessonData = { id: Date.now(), title: topic, content: content, date: new Date().toLocaleDateString('fr-FR') };
+        document.getElementById('lesson-content').innerHTML = formatMarkdown(content);
+        const saveBtn = document.getElementById('btn-save-lesson');
+        saveBtn.textContent = "Sauvegarder dans mon classeur";
+        saveBtn.disabled = false;
+        currentBox.classList.remove('hidden');
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        loader.classList.add('hidden');
+        btn.disabled = false;
+      }
+    }
+
+    function saveCurrentLesson() {
+      if (!currentLessonData) return;
+      savedLessons.unshift(currentLessonData);
+      localStorage.setItem('italiano_lessons', JSON.stringify(savedLessons));
+      const saveBtn = document.getElementById('btn-save-lesson');
+      saveBtn.textContent = "Sauvegardée !";
+      saveBtn.disabled = true;
+      renderSavedLessons();
+    }
+
+    function deleteLesson(id, e) {
+      e.stopPropagation();
+      savedLessons = savedLessons.filter(l => l.id !== id);
+      localStorage.setItem('italiano_lessons', JSON.stringify(savedLessons));
+      renderSavedLessons();
+    }
+
+    function openLessonModal(id) {
+      const lesson = savedLessons.find(l => l.id === id);
+      if (!lesson) return;
+      document.getElementById('modal-lesson-title').textContent = lesson.title;
+      document.getElementById('modal-lesson-body').innerHTML = formatMarkdown(lesson.content);
+      document.getElementById('lesson-modal').classList.remove('hidden');
+    }
+
+    function closeLessonModal() {
+      document.getElementById('lesson-modal').classList.add('hidden');
+    }
+
+    function renderSavedLessons() {
+      const grid = document.getElementById('saved-lessons-grid');
+      document.getElementById('saved-lessons-count').textContent = savedLessons.length;
+
+      if (savedLessons.length === 0) {
+        grid.innerHTML = `<div class="col-span-full bg-white/60 border border-dashed border-stone-300 rounded-2xl p-6 text-center text-xs text-stone-400">Aucune fiche sauvegardée pour le moment. Crée ta première fiche ci-dessus !</div>`;
+        return;
+      }
+
+      grid.innerHTML = savedLessons.map(l => `
+        <div onclick="openLessonModal(${l.id})" class="bg-white hover:border-[#4E8C61] border border-stone-200/90 rounded-2xl p-4 shadow-xs cursor-pointer transition flex items-center justify-between gap-3">
+          <div>
+            <p class="font-bold text-stone-800 text-sm">${l.title}</p>
+            <p class="text-xs text-stone-400 mt-0.5">Créée le ${l.date}</p>
+          </div>
+          <button onclick="deleteLesson(${l.id}, event)" class="text-stone-400 hover:text-[#C25962] p-1.5 text-xs font-semibold">Suppr.</button>
+        </div>
+      `).join('');
+    }
+
+    // --- ONGLET 5 : CAHIER DE TEXTE & OBJECTIFS (AVEC SAUVEGARDE LOCALE) ---
+    let goals = JSON.parse(localStorage.getItem('italiano_goals') || 'null') || [
+      { id: 1, text: "Apprendre les salutations et se présenter en 3 phrases", date: "", done: true },
+      { id: 2, text: "Réviser la conjugaison de essere et avere", date: "", done: false },
+      { id: 3, text: "Faire une série d'exercices sur les articles", date: "", done: false }
+    ];
+
+    function saveGoals() {
+      localStorage.setItem('italiano_goals', JSON.stringify(goals));
+      renderGoals();
+    }
+
+    function addGoal(e) {
+      e.preventDefault();
+      const input = document.getElementById('goal-input');
+      const dateInput = document.getElementById('goal-date');
+      const text = input.value.trim();
+      if (!text) return;
+
+      goals.unshift({ id: Date.now(), text, date: dateInput.value, done: false });
+      input.value = '';
+      dateInput.value = '';
+      saveGoals();
+    }
+
+    function toggleGoal(id) {
+      goals = goals.map(g => g.id === id ? { ...g, done: !g.done } : g);
+      saveGoals();
+    }
+
+    function deleteGoal(id) {
+      goals = goals.filter(g => g.id !== id);
+      saveGoals();
+    }
+
+    async function suggestGoalWithAI() {
+      const btn = document.getElementById('btn-ai-goal');
+      btn.disabled = true;
+      btn.textContent = "Réflexion...";
+      try {
+        const existing = goals.map(g => g.text).join(', ');
+        const suggestion = await callGemini(
+          `Propose UN seul objectif d'apprentissage de l'italien court, concret et motivant (maximum 12 mots) pour un élève qui a déjà dans sa liste : [${existing}]. Réponds uniquement par la phrase de l'objectif, sans guillemets ni ponctuation finale inutile.`
+        );
+        goals.unshift({ id: Date.now(), text: suggestion.trim(), date: new Date().toISOString().split('T')[0], done: false });
+        saveGoals();
+      } catch (err) {
+        alert(err.message);
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Suggérer un devoir IA";
+      }
+    }
+
+    function renderGoals() {
+      const list = document.getElementById('goals-list');
+      const total = goals.length;
+      const doneCount = goals.filter(g => g.done).length;
+      const pct = total === 0 ? 0 : Math.round((doneCount / total) * 100);
+
+      document.getElementById('progress-text').textContent = `${pct}%`;
+      document.getElementById('progress-bar').style.width = `${pct}%`;
+      document.getElementById('progress-subtext').textContent = `${doneCount} sur ${total} devoir${total > 1 ? 's' : ''} terminé${doneCount > 1 ? 's' : ''}`;
+
+      if (total === 0) {
+        list.innerHTML = `<p class="text-center text-xs text-stone-400 py-8">Ton cahier de texte est vide. Ajoute ton premier objectif !</p>`;
+        return;
+      }
+
+      list.innerHTML = goals.map(g => `
+        <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl border transition ${g.done ? 'bg-[#EBF7EE]/50 border-[#BCE3C5]/70' : 'bg-[#FCFBF9] border-stone-200/80'}">
+          <label class="flex items-center gap-3 cursor-pointer flex-1">
+            <input type="checkbox" ${g.done ? 'checked' : ''} onchange="toggleGoal(${g.id})"
+              class="w-5 h-5 rounded-md accent-[#4E8C61] cursor-pointer" />
+            <div>
+              <p class="text-sm font-medium ${g.done ? 'line-through text-stone-400' : 'text-stone-800'}">${g.text}</p>
+              ${g.date ? `<span class="text-[11px] text-stone-400">Pour le ${new Date(g.date).toLocaleDateString('fr-FR')}</span>` : ''}
+            </div>
+          </label>
+          <button onclick="deleteGoal(${g.id})" class="text-stone-400 hover:text-[#C25962] px-2 py-1 text-xs">Suppr.</button>
+        </div>
+      `).join('');
+    }
+
+    // Initialisation au chargement de la page
+    renderChatHistory();
+    renderSavedLessons();
+    renderGoals();
+  </script>
+</body>
+</html>
